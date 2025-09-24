@@ -1,0 +1,146 @@
+.contact-section {
+  padding: 70px 20px;
+  text-align: center;
+  background: #3333;
+}
+
+.contact-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+  font-size: 80px;
+  font-weight: 600;
+}
+
+.contact-title span {
+  background: linear-gradient(90deg, #ff4d8d, #ff914d);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.contact-subtitle {
+  font-size: 1rem;
+  color: white;
+  max-width: 600px;
+  margin: 0 auto 40px auto;
+  line-height: 1.6;
+}
+
+.contact-links {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.contact-icon {
+  font-size: 2rem;
+  color: #fff;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-icon.linkedin { background: #0077b5; }
+.contact-icon.instagram { background: linear-gradient(45deg, #fd1d1d, #ff914d, #833ab4); }
+.contact-icon.facebook { background: #1877f2; }
+.contact-icon.twitter { background: #1da1f2; }
+.contact-icon.email { background: linear-gradient(90deg, #ff4d8d, #ff914d); }
+
+.contact-icon:hover {
+  transform: translateY(-6px) scale(1.1);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.contact-form-section {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 0.75rem;
+  margin: 0.5rem 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  box-sizing: border-box; /* Added for proper sizing */
+}
+
+.contact-form button {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  background-color: #0077b6;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 100%; /* Make button full width on mobile */
+  margin-top: 0.5rem;
+}
+
+.contact-form button:hover {
+  background-color: #023e8a;
+}
+
+.status-message {
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+.contact-title h2 {
+  width: 100%; /* Changed from 50% to full width */
+  text-align: center;
+  font-size: 24px;
+  line-height: 40px;
+  margin: 0 auto 20px auto; /* Added margin for spacing */
+  max-width: 500px; /* Limit width on larger screens */
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 768px) {
+  .contact-title {
+    font-size: 60px; /* Smaller font on tablets */
+  }
+  
+  .contact-title h2 {
+    font-size: 20px;
+    line-height: 32px;
+    padding: 0 10px;
+  }
+  
+  .contact-form-section {
+    padding: 1.5rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .contact-title {
+    font-size: 40px; /* Even smaller on mobile */
+    margin-bottom: 10px;
+  }
+  
+  .contact-title h2 {
+    font-size: 18px;
+    line-height: 28px;
+  }
+  
+  .contact-section {
+    padding: 40px 15px;
+  }
+  
+  .contact-form-section {
+    padding: 1rem;
+  }
+  
+  .contact-form input,
+  .contact-form textarea {
+    padding: 0.6rem;
+  }
+}

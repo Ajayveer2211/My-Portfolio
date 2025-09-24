@@ -1,0 +1,89 @@
+.skills-section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.skills-title {
+
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+  font-size: 80px;
+ font-weight: 600;
+}
+
+.skills-title span {
+  background: linear-gradient(90deg, #ff4d8d, #ff914d);
+  background-clip:text ;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.skills-filters {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  background: #f0f0f0;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.filter-btn.active {
+  background: linear-gradient(90deg, #ff4d8d, #ff914d);
+  color: #fff;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.skill-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  text-align: left;
+   transition: all 0.03s ease;
+}
+
+  
+
+
+.skill-card h3 {
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color:#333
+  
+}
+
+.progress-bar {
+  background: #f0f0f0;
+  border-radius: 8px;
+  height: 8px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+.progress-fill {
+  background: linear-gradient(90deg, #ff4d8d, #ff914d);
+  height: 100%;
+  border-radius: 8px;
+}
+
+.skill-level {
+  font-size: 0.9rem;
+  color: #555;
+  font-weight: 500;
+}

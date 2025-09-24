@@ -1,0 +1,258 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background: var(--nav-bg);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  transition: background 0.3s ease;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  cursor: pointer;
+  background: linear-gradient(270deg, var(--gradient-start) 10%, var(--gradient-end) 100%);
+  background-clip:text ;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.nav-menu {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-menu li {
+  cursor: pointer;
+  font-weight: 500;
+  transition: color 0.3s;
+  list-style: none;
+  text-decoration: none;
+  /* Added theme-specific colors */
+  color: blue; /* Default for light mode */
+}
+
+.nav-menu li a {
+  list-style: none;
+  text-decoration: none;
+  /* Added theme-specific colors */
+  color: blue; /* Default for light mode */
+}
+
+/* Dark mode styles */
+[data-theme="dark"] .nav-menu li,
+[data-theme="dark"] .nav-menu li a {
+  color: white; /* White for dark mode */
+}
+
+/* Light mode styles */
+[data-theme="light"] .nav-menu li,
+[data-theme="light"] .nav-menu li a {
+  color: blue; /* Blue for light mode */
+}
+
+.nav-menu li:hover {
+  color: var(--gradient-start);
+}
+
+.nav-connect {
+  padding: 8px 18px;
+  background: var(--button-bg);
+  color: var(--button-text);
+  border-radius: 50px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.nav-connect:hover {
+  background: var(--button-hover);
+  transform: scale(1.05);
+}
+
+/* Hamburger menu (hidden by default) */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.hamburger .bar {
+  width: 25px;
+  height: 3px;
+  background-color: var(--nav-text-color);
+  margin: 3px 0;
+  transition: 0.3s;
+}
+
+/* Sidebar styles */
+.sidebar {
+  position: fixed;
+  top: 0;
+  right: -300px;
+  width: 300px;
+  height: 100vh;
+  z-index: 1000;
+  transition: right 0.3s ease;
+}
+
+.sidebar.active {
+  right: 0;
+}
+
+.sidebar-content {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: var(--nav-bg);
+  padding: 20px;
+  z-index: 1001;
+  overflow-y: auto;
+  transition: background 0.3s ease;
+}
+
+.sidebar-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 999;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease;
+}
+
+.sidebar.active + .sidebar-overlay {
+  opacity: 1;
+  visibility: visible;
+}
+
+.sidebar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-logo {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  background: linear-gradient(270deg, var(--gradient-start) 10%, var(--gradient-end) 100%);
+  background-clip:text ;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.sidebar-close {
+  color: var(--nav-text-color);
+  font-size: 28px;
+  cursor: pointer;
+  padding: 5px;
+  transition: color 0.3s ease;
+}
+
+.sidebar-menu {
+  list-style: none;
+  margin-bottom: 30px;
+}
+
+.sidebar-menu li {
+  padding: 15px 0;
+  font-weight: 500;
+  cursor: pointer;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  transition: color 0.3s;
+  /* Added theme-specific colors for sidebar */
+  color: blue; /* Default for light mode */
+}
+
+.sidebar-menu li a {
+  /* Added theme-specific colors for sidebar links */
+  color: blue; /* Default for light mode */
+}
+
+/* Dark mode styles for sidebar */
+[data-theme="dark"] .sidebar-menu li,
+[data-theme="dark"] .sidebar-menu li a {
+  color: white; /* White for dark mode */
+}
+
+/* Light mode styles for sidebar */
+[data-theme="light"] .sidebar-menu li,
+[data-theme="light"] .sidebar-menu li a {
+  color: blue; /* Blue for light mode */
+}
+
+.sidebar-menu li:hover {
+  color: var(--gradient-start);
+}
+
+.sidebar-connect {
+  padding: 10px 20px;
+  background: var(--button-bg);
+  color: var(--button-text);
+  border-radius: 50px;
+  font-weight: 500;
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.3s;
+  width: fit-content;
+  margin: 0 auto;
+}
+
+.sidebar-connect:hover {
+  background: var(--button-hover);
+  transform: scale(1.05);
+}
+
+/* Responsive styles */
+@media screen and (max-width: 900px) {
+  .nav-menu {
+    gap: 15px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .navbar {
+    padding: 15px 20px;
+  }
+  
+  .nav-menu {
+    display: none;
+  }
+  
+  .nav-connect {
+    display: none;
+  }
+  
+  .hamburger {
+    display: flex;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .logo {
+    font-size: 20px;
+  }
+  
+  .navbar {
+    padding: 12px 15px;
+  }
+  
+  .sidebar {
+    width: 250px;
+  }
+}

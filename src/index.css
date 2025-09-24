@@ -1,0 +1,61 @@
+*{
+  margin:0;
+  padding:0;
+}
+body{
+  height: 100vh;
+  background: black;
+  color: white;
+}
+
+/* Light theme (default) */
+:root {
+  --nav-text-color: #2563eb; /* Blue for nav items in light theme */
+  --bg-color: #ffffff;
+  --text-color: #333333;
+  --input-bg: #ffffff;
+  --input-border: #cccccc;
+  --input-text: #333333;
+  --button-bg: #0077b6;
+  --button-hover: #023e8a;
+  --button-text: #ffffff;
+  --status-color: #333333;
+  --section-bg: #f8f9fa;
+  --gradient-start: #ff4d8d;
+  --gradient-end: #ff914d;
+  --nav-bg: rgba(255, 255, 255, 0.9);
+  --footer-bg: #f8f9fa;
+  --footer-text: #333333;
+  --card-bg: #ffffff;
+  --card-shadow: rgba(0, 0, 0, 0.1);
+}
+
+/* Dark theme */
+[data-theme="dark"] {
+  --nav-text-color: #ffffff; /* White for nav items in dark theme */
+  --bg-color: #1a1a1a;
+  --text-color: #f0f0f0;
+  --input-bg: #2d2d2d;
+  --input-border: #444444;
+  --input-text: #f0f0f0;
+  --button-bg: #1565c0;
+  --button-hover: #0d47a1;
+  --button-text: #ffffff;
+  --status-color: #f0f0f0;
+  --section-bg: #2d2d2d;
+  --gradient-start: #ff4d8d;
+  --gradient-end: #ff914d;
+  --nav-bg: rgba(26, 26, 26, 0.9);
+  --footer-bg: #2d2d2d;
+  --footer-text: #f0f0f0;
+  --card-bg: #2d2d2d;
+  --card-shadow: rgba(0, 0, 0, 0.3);
+}
+
+/* Apply variables to global elements */
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+

@@ -1,0 +1,28 @@
+.footer {
+  background-color: #0a0a0a;
+  color: #fff;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.footer-tagline {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.footer-icons a {
+  color: #fff;
+  margin: 0 0.5rem;
+  font-size: 1.5rem;
+  transition: color 0.3s;
+}
+
+.footer-icons a:hover {
+  color: #0077b6; /* Change color on hover */
+}
+
+.footer-copy {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #ccc;
+}
